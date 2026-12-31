@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Arabic Palace Restaurant | مطعم القصر العربي, Kigali</title>
+<meta name="claude:search" content="Website for Arabic Palace Restaurant (مطعم القصر العربي), a Syrian-run Arab restaurant at Sonatubes, Kicukiro, Kigali. Browse the full menu, build an order or book a table over WhatsApp, see hours, services and reviews. Styled with Arabic geometric patterns and arches.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0e3b38;--teal2:#14504b;--saffron:#eaa63b;--pom:#b02b44;--paper:#115049;--ink:#f6ecd8;--card:#176258;--line:#2f7d72;--hl:#f0b24f;--disp:'Reem Kufi','Segoe UI',sans-serif;--body:'Alegreya Sans','Segoe UI',sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+:root[data-theme="white"]{--paper:#fff;--ink:#17302d;--card:#f4f8f7;--line:#d5e0dd;--hl:#b02b44;color-scheme:light}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--body);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.1}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(10px + env(safe-area-inset-top,0px)) 5vw 10px;background:color-mix(in srgb,var(--teal) 92%,transparent);backdrop-filter:blur(8px);color:#f4ead8}
+nav b{font-family:var(--disp);font-size:20px;display:flex;align-items:center;gap:8px}
+nav b svg{width:26px;animation:spin 24s linear infinite}
+nav div{display:flex;gap:18px;font-size:16px;overflow-x:auto}
+nav a{text-decoration:none;white-space:nowrap;opacity:.85}nav a:hover,nav a.cur{opacity:1;color:var(--saffron)}nav a.cur{border-bottom:2px solid var(--saffron)}nav div{min-width:0}nav b{cursor:pointer}
+.pg{display:none}.pg.on{display:block;animation:pgin .7s cubic-bezier(.2,.8,.2,1) both}@keyframes pgin{from{opacity:0;transform:translateY(26px) scale(.99)}}
+.sub{padding-top:130px;min-height:80vh}
+#tg{background:none;border:1px solid #f4ead855;color:inherit;border-radius:20px;padding:2px 10px;cursor:pointer;font:inherit}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero{min-height:100svh;background:var(--teal);color:#f4ead8;position:relative;display:grid;place-items:center;text-align:center;padding:110px 5vw 70px;overflow:hidden}
+.hero .pat{position:absolute;inset:0;opacity:.13;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath d='M40 4l9 21 21-9-9 21 21 9-21 9 9 21-21-9-9 21-9-21-21 9 9-21-21-9 21-9-9-21 21 9z' fill='none' stroke='%23eaa63b' stroke-width='1.2'/%3E%3C/svg%3E");animation:drift 60s linear infinite}
+@keyframes drift{to{background-position:160px 80px}}
+.arch{position:relative;width:min(560px,92vw);padding:70px 6vw 56px;border:2px solid var(--saffron);border-radius:999px 999px 18px 18px;background:radial-gradient(circle at 50% 0,#1b6a63,#0e3b38 70%);box-shadow:0 0 0 10px #0e3b38,0 0 0 12px #eaa63b88,0 30px 80px #0008;animation:open 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes open{from{clip-path:inset(100% 0 0 0);opacity:0}to{clip-path:inset(0);opacity:1}}
+.star{width:84px;margin:0 auto 14px;display:block;animation:spin 30s linear infinite}
+.star path{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 2.4s .6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ar{font-family:var(--disp);font-size:clamp(40px,9vw,68px);color:var(--saffron);animation:rise 1s 1.1s both}
+.hero h1{font-size:clamp(32px,7vw,54px);letter-spacing:.04em;animation:rise 1s 1.3s both}
+.hero p{margin:12px auto 22px;max-width:30ch;opacity:.9;animation:rise 1s 1.5s both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;animation:rise 1s 1.7s both}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;background:var(--saffron);color:#26180a;font:700 17px var(--body);text-decoration:none;border:2px solid var(--saffron);cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0005}
+.btn.o{background:none;color:inherit;border-color:currentColor}
+.badge{display:inline-flex;gap:8px;align-items:center;margin-top:22px;padding:6px 16px;border-radius:99px;background:#0006;font-size:16px;animation:rise 1s 1.9s both}
+.dot{width:10px;height:10px;border-radius:50%;background:#e44;animation:pulse 1.8s infinite}.dot.on{background:#4ddc82}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #fff0;opacity:.6}}
+.steam{position:absolute;bottom:0;left:0;right:0;height:80px;pointer-events:none}
+.band{background:var(--pom);color:#fbeedd;overflow:hidden;white-space:nowrap;padding:12px 0;font:500 20px var(--disp)}
+.band span{display:inline-block;padding-right:3em;animation:mq 38s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:90px 5vw;max-width:1180px;margin:auto}
+.full{max-width:none;background:var(--teal);color:#f4ead8}.full>div{max-width:1180px;margin:auto}
+.head{display:flex;align-items:center;gap:16px;margin-bottom:34px}
+.head h2{font-size:clamp(24px,5vw,46px);min-width:0;order:0}.head .a{font:500 clamp(24px,4vw,38px) var(--disp);color:var(--hl);order:2;direction:rtl;white-space:nowrap}.full .a{color:var(--saffron)}
+.head:after{content:"✦";order:1;flex:1;min-width:50px;text-align:center;color:var(--saffron);font-size:20px;line-height:1;animation:spin2 8s linear infinite;background:linear-gradient(90deg,transparent,var(--saffron)) left center/calc(50% - 18px) 2px no-repeat,linear-gradient(270deg,transparent,var(--saffron)) right center/calc(50% - 18px) 2px no-repeat}@keyframes spin2{50%{text-shadow:0 0 12px var(--saffron)}}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-bottom:34px}
+.stat{text-align:center;padding:22px 10px;border:1.5px solid var(--saffron);border-radius:90px 90px 14px 14px}
+.stat b{display:block;font:700 40px var(--disp);color:var(--saffron)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.tile{padding:24px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:90px 90px 16px 16px;border-top-width:3px;border-top-color:var(--pom);transition:transform .35s}
+.tile:hover{transform:translateY(-6px) rotate(-.6deg)}
+.tile h3{font-size:22px;margin:10px 0 6px;text-align:center}.tile p{text-align:center;font-size:17px}.tile i{display:block;text-align:center;font-style:normal;font-size:34px}
+#mn{padding-bottom:30px}
+.tabs{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 14px;position:sticky;top:58px;z-index:5;background:var(--paper)}
+.tabs button{flex:none;padding:8px 20px;border:1.5px solid var(--teal2);background:none;color:var(--ink);border-radius:99px 99px 6px 6px;font:500 17px var(--disp);cursor:pointer;transition:.25s}
+.tabs button.on,.tabs button:hover{background:var(--teal);color:var(--saffron);border-color:var(--teal)}
+.srch{width:100%;max-width:420px;padding:11px 18px;margin:6px 0 24px;border:1.5px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);font:inherit}
+.gt{font:700 24px var(--disp);color:var(--hl);margin:28px 0 4px}.gn{opacity:.75;font-size:16px;margin-bottom:8px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:4px 46px}
+.it{padding:10px 0;border-bottom:1px dotted var(--line);animation:fi .5s both}
+@keyframes fi{from{opacity:0;transform:translateX(-14px)}}
+.it .r{display:flex;gap:10px;align-items:baseline}.it b{font:500 19px var(--disp)}.it .d{font-size:15.5px;opacity:.78;line-height:1.35}
+.it .lead{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+.pr{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.pr button{border:1.5px solid var(--saffron);background:none;color:var(--ink);padding:3px 12px;border-radius:99px;font:500 15px var(--body);cursor:pointer;transition:.2s}
+.pr button:hover,.pr button.pop{background:var(--saffron);color:#26180a;transform:scale(1.08)}
+.pr small{opacity:.7}
+.note{margin-top:18px;font-size:15.5px;opacity:.75}
+.pv{position:relative;display:inline-flex;align-items:center;gap:4px;border-radius:99px;transition:background .25s}.pv.has{background:var(--saffron);color:#26180a;padding:2px 10px 2px 3px;gap:6px}
+.pv.has button{border:0;background:#26180a;color:var(--saffron);width:28px;height:28px;padding:0;border-radius:50%;font:700 18px/1 var(--body)}.pv.has button:hover{background:#26180a;color:#fff;transform:scale(1.12)}.qn{min-width:20px;text-align:center;font-weight:700;animation:pop .3s}@keyframes pop{50%{transform:scale(1.5)}}
+.fl{position:absolute;right:6px;top:-4px;font:700 18px var(--disp);font-style:normal;color:#2fbf71;pointer-events:none;animation:fl .8s forwards}@keyframes fl{to{transform:translateY(-34px);opacity:0}}
+#tg{display:grid;place-items:center;width:38px;height:38px;padding:0;border-radius:50%;font-size:22px;line-height:1;flex:none;transition:.25s}#tg:hover{border-color:var(--saffron);color:var(--saffron)}
+nav sup{background:var(--saffron);color:#26180a;border-radius:99px;padding:0 6px;font-weight:700;font-size:12px}nav sup:empty{display:none}body.po #cart{display:none}
+.ocard{display:grid;grid-template-columns:1.4fr 1fr;gap:34px;align-items:start}@media(max-width:820px){.ocard{grid-template-columns:1fr}}
+#cl{padding:0}#cl li{list-style:none;display:grid;grid-template-columns:1fr auto auto auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px dotted var(--line);animation:fi .4s both}#cl .nm b{font:500 19px var(--disp);display:block}#cl small{opacity:.7}.lt{min-width:96px;text-align:right}.rm{border:0;background:none;color:var(--hl);font-size:18px;cursor:pointer}@media(max-width:640px){#cl li{grid-template-columns:1fr auto}}
+.sum{padding:24px;border:1.5px solid var(--saffron);border-radius:24px;background:var(--card);position:sticky;top:90px;display:grid;gap:12px}.tr{display:flex;justify-content:space-between}
+#cart{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;transform:translate(-50%,160%);transition:transform .5s cubic-bezier(.2,1.2,.3,1);display:flex;gap:14px;align-items:center;background:var(--teal);color:#f4ead8;border:2px solid var(--saffron);border-radius:99px;padding:8px 10px 8px 22px;box-shadow:0 12px 40px #0007;max-width:94vw}
+#cart.s{transform:translate(-50%,0)}
+#sheet{position:fixed;inset:0;z-index:40;background:#000a;display:none;align-items:flex-end;justify-content:center}
+#sheet.o{display:flex}
+#sheet div{background:var(--paper);width:min(520px,100%);max-height:80vh;overflow:auto;border-radius:28px 28px 0 0;padding:24px;animation:rise .4s}
+#sheet li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dotted var(--line);list-style:none}
+#sheet li button{border:0;background:none;color:var(--pom);font-size:20px;cursor:pointer}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:34px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{padding:4px 14px;border-radius:99px;border:1px solid #eaa63b99;font-size:16px}
+.ab h3{font-size:21px;color:var(--saffron);margin:20px 0 8px}.ab h3:first-child{margin-top:0}
+.hrs li{display:flex;justify-content:space-between;list-style:none;padding:8px 14px;border-radius:10px;transition:.3s}
+.hrs li.t{background:var(--saffron);color:#26180a;font-weight:700;transform:scale(1.03)}
+.rev{display:flex;gap:18px;overflow-x:auto;padding-bottom:14px;scroll-snap-type:x mandatory}
+.rev blockquote{flex:none;width:min(330px,80vw);scroll-snap-align:start;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:18px;border-left:5px solid var(--saffron)}
+.rev cite{display:block;margin-top:8px;font-size:15px;opacity:.7;font-style:normal}
+form{display:grid;gap:12px}
+input,select{padding:11px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;width:100%}
+.full input,.full select{background:#0b2d2a;color:#f4ead8;border-color:#eaa63b66}
+.rw{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.map{position:relative;min-height:240px;border-radius:20px;border:2px solid var(--saffron);background:#1a5e57 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M0 30h60M30 0v60' stroke='%23ffffff18' stroke-width='6'/%3E%3C/svg%3E");display:grid;place-items:center;text-align:center;padding:20px;overflow:hidden}
+.pin{font-size:42px;animation:bob 1.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-12px)}}
+footer{background:var(--teal);color:#f4ead8;text-align:center;padding:60px 5vw calc(60px + env(safe-area-inset-bottom,0px))}
+footer .ar{animation:none;font-size:44px}
+@media(prefers-reduced-motion:reduce){*,*:before{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}.rv{opacity:1;transform:none}.star path{stroke-dashoffset:0}}
+@media(max-width:640px){nav b em{display:none}nav div{gap:14px;font-size:15px}section{padding:64px 5vw}.sub{padding-top:110px}.rw{grid-template-columns:1fr}}
+.mi{width:46px;height:46px;border-radius:8px;object-fit:cover;flex:none}#ann{position:fixed;top:56px;left:0;right:0;z-index:19;background:var(--saffron);color:#26180a;text-align:center;padding:6px 12px;font-weight:700}#bmsg{color:var(--saffron)}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" onerror="var s=document.createElement('script');s.src='https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.js';document.head.appendChild(s)"></script>
+</head>
+<body>
+<nav><b id="lg"><svg viewBox="0 0 80 80"><path d="M40 4l9 21 21-9-9 21 21 9-21 9 9 21-21-9-9 21-9-21-21 9 9-21-21-9 21-9-9-21 21 9z" fill="#eaa63b"/></svg><em style="font-style:normal">Arabic Palace</em></b>
+<div><a href="#favourites">Favourites</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit</a><a href="#book">Book</a><a href="#orders">Orders <sup id="oc"></sup></a></div><button id="tg" aria-label="Switch between green and white theme" title="Switch theme">◐</button></nav>
+
+<div id="ann" hidden></div>
+<main class="pg on" id="pg-favourites"><header class="hero"><div class="pat"></div>
+<div class="arch">
+<svg class="star" viewBox="0 0 80 80"><path d="M40 4l9 21 21-9-9 21 21 9-21 9 9 21-21-9-9 21-9-21-21 9 9-21-21-9 21-9-9-21 21 9z" fill="none" stroke="#eaa63b" stroke-width="2"/></svg>
+<div class="ar">القصر العربي</div>
+<h1>ARABIC PALACE</h1>
+<p id="ct-tagline">Syrian shawarma, mandi and grills, served fast in the heart of Sonatubes, Kigali.</p>
+<div class="btns"><a class="btn" href="#menu">See the menu</a><a class="btn o" href="#book">Book a table</a></div>
+<div class="badge"><i class="dot" id="dot"></i><span id="open">Checking hours…</span></div>
+</div></header>
+
+<div class="band"><span id="mq"></span></div>
+
+<section><div class="head rv"><h2>What Kigali loves</h2><span class="a">الأفضل</span></div>
+<div class="stats rv"><div class="stat"><b data-n="4.8" data-d="1">0</b>Google rating</div><div class="stat"><b data-n="800" data-s="+">0</b>reviews</div><div class="stat"><b data-n="9">0</b>am to 11:30 pm daily</div><div class="stat"><b>10–30K</b>RF per person</div></div>
+<div class="grid">
+<div class="tile rv"><i>🌯</i><h3>Syrian Shawarma</h3><p>Slow-grilled to perfection and wrapped in fresh bread. The most praised dish in the reviews.</p></div>
+<div class="tile rv"><i>🍖</i><h3>Goat Mandi</h3><p>Tender, perfectly spiced goat with fragrant Kabsa and Bukhari rice, in generous portions.</p></div>
+<div class="tile rv"><i>🥣</i><h3>House mayonnaise</h3><p>The homemade garlic mayo sauce and well-seasoned chicken get a special mention.</p></div>
+<div class="tile rv"><i>🍵</i><h3>Complimentary hot tea</h3><p>A traditional touch: hot tea served free at the end of your meal.</p></div></div>
+<div class="head rv" style="margin-top:60px"><h2>What guests say</h2></div>
+<div class="rev">
+<blockquote class="rv">Polite, warm and highly professional service. Local Rwandan waiters and welcoming Syrian management.<cite>Service and hospitality</cite></blockquote>
+<blockquote class="rv">Orders come out incredibly fast. Wait times are kept to a minimum.<cite>Speed</cite></blockquote>
+<blockquote class="rv">Cozy, trendy and casual. Everyone loves the open kitchen where you watch food made fresh.<cite>Ambiance</cite></blockquote>
+<blockquote class="rv">At night you get a pleasant view of the Kigali city lights.<cite>The view</cite></blockquote>
+<blockquote class="rv">Right on the main road near Sonatube, easy to spot and easy to reach by car or on foot.<cite>Location</cite></blockquote>
+<blockquote class="rv">Authentic Middle Eastern flavours from a professional Syrian team. Street parking can be tight at the dinner rush.<cite>The overall verdict</cite></blockquote></div></section>
+
+</main>
+<main class="pg" id="pg-menu"><section id="mn" class="sub" style="padding-bottom:30px"><div class="head rv"><h2>The menu</h2><span class="a">القائمة</span></div>
+<p class="rv" style="margin-bottom:12px">Tap a price to add a dish, then use − and + to change the quantity. Review and send everything from the Orders page. Prices are in Rwandan francs (RF).</p>
+<div class="tabs" id="tabs" role="tablist"></div>
+<input class="srch" id="q" type="search" placeholder="Search all dishes, e.g. mandi, pizza, mango" aria-label="Search menu">
+<div id="menu"></div>
+<p class="note">Fast food, burgers, chicken and shawarma meals are served with chips and mayonnaise. Grills are served with salads and bread.</p></section></main>
+
+<main class="pg" id="pg-about"><section class="full sub"><div><div class="head rv"><h2>Good to know</h2><span class="a">معلومات</span></div>
+<div class="two ab rv" id="ab"></div></div></section></main>
+
+<main class="pg" id="pg-visit"><section class="sub"><div class="head rv"><h2>Visit us</h2><span class="a">زورونا</span></div>
+<div class="two">
+<div class="rv"><p id="ct-addr"><b>Arabic Palace Restaurant</b><br>Yima House, 1st floor<br>Kicukiro, Sonatubes, Kigali, Rwanda<br>Plus code: 24J2+RM Kigali</p>
+<p id="ct-ph" style="margin:14px 0"><a href="tel:+250795588333">+250 795 588 333</a><br><a href="tel:+250795626695">+250 795 626 695</a></p>
+<h3 style="margin:22px 0 10px;font-size:22px">Opening hours</h3><ul class="hrs" id="hrs" style="padding:0"></ul></div>
+<div class="rv"><div class="map"><div><div class="pin">📍</div><h3>Right on the main road by Sonatubes</h3><p style="margin:8px 0 16px">Dine in, take away, drive-through and delivery.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arabic+Palace+Restaurant+Sonatubes+Kigali">Get directions</a></div></div></div></div></section></main>
+
+<main class="pg" id="pg-book"><section class="full sub"><div><div class="head rv"><h2>Book a table</h2><span class="a">احجز</span></div>
+<div class="two rv"><div><p>We accept reservations and cater for groups, families and events. Fill this in and we open WhatsApp with your request ready to send.</p><p style="margin-top:14px">Prefer to talk? Call <a href="tel:+250795588333">+250 795 588 333</a>.</p></div>
+<form id="bf"><input id="bn" placeholder="Your name" required><input id="bph" type="tel" placeholder="Phone number" required><div class="rw"><input id="bd" type="date" required><input id="bt" type="time" value="19:00" required></div><select id="bg"></select><button class="btn" type="submit">Send booking on WhatsApp</button></form></div></div></section></main>
+
+<main class="pg" id="pg-orders"><section class="sub"><div class="head rv"><h2>Your order</h2><span class="a">طلباتك</span></div>
+<div id="oe" class="rv" style="text-align:center;padding:40px 0"><div style="font-size:60px">🧺</div><h3 style="margin:10px 0">Your order is empty</h3><p style="margin-bottom:18px">Add dishes from the menu and they will appear here.</p><a class="btn" href="#menu">Browse the menu</a></div>
+<div class="ocard" id="ob" hidden><div><ul id="cl"></ul><button class="btn o" id="oclr" style="color:var(--ink);margin-top:14px">Clear order</button></div>
+<div class="sum"><h3>Order details</h3><select id="ot" aria-label="Order type"><option>Dine-in</option><option>Takeaway</option><option>Delivery</option></select><input id="on" placeholder="Your name"><input id="op" type="tel" placeholder="Phone number"><input id="oa" placeholder="Delivery address" hidden><input id="ono" placeholder="Notes (optional)"><div class="tr"><span>Items</span><span id="oi"></span></div><p id="ct" style="font:700 24px var(--disp)"></p><p class="note" style="margin:0">Delivery fees are confirmed on WhatsApp.</p><p id="oerr" hidden style="color:var(--hl)"></p><button class="btn" id="cs2" type="button">Complete order</button><a class="btn o" id="cs" href="#" style="text-align:center">Or send on WhatsApp</a></div></div></section></main>
+<footer><div class="ar">شكراً لزيارتكم</div><h2 style="margin:8px 0">Thank you for coming. See you soon again.</h2><p id="ct-foot">Arabic Palace Restaurant · Kicukiro, Sonatubes, Kigali · 9 am to 11:30 pm</p></footer>
+
+<div id="cart"><span id="cn"></span><button class="btn" id="cv">View order</button></div>
+
+
+<script>
+/* ===================================================================================
+   YOUR SUPABASE PROJECT: the only thing to set. Use the SAME two values in both files
+   (customer site and owner dashboard) so orders reach the dashboard.
+   Supabase > Project Settings > API: copy "Project URL" and the "anon" / "publishable" key.
+   The anon key is public by design. NEVER paste the service_role / secret key here.
+   =================================================================================== */
+const SUPABASE_URL = '';
+const SUPABASE_ANON_KEY = '';
+
+const $=s=>document.querySelector(s),fmt=n=>'RF '+Math.round(n*1000).toLocaleString('en');
+// Item format: Name|description|price or "Label:price,Label:price" (prices in thousands of RF)
+let M=[
+['Shawarma','الشاورما',[['Sandwiches','Chicken and beef slices with marinade and special sauce',['Khartush|Small|Chicken:3,Beef:4','Normal size||Chicken:6,Beef:7','Large size||Chicken:9,Beef:10','With mushrooms and cheese||Chicken:7,Beef:8','Extra shawarma||Chicken:8,Beef:9','Pane dish sandwich||Chicken:9,Beef:10']],
+['Meals','Served with chips and mayonnaise',['Meal large||Chicken:16,Beef:17','Meal medium||Chicken:14,Beef:15','Sirat|With mushrooms and cheese|Chicken:12,Beef:13','Small size||Chicken:8,Beef:9','Medium size||Chicken:11,Beef:12','Large size||Chicken:14,Beef:15','200 g shawarma slices||Chicken:12,Beef:13']]]],
+['Fast food','الوجبات السريعة',[['Meals','Served with chips and mayonnaise',['Crispy|Fried chicken breast with special spices|12','Zinger|Fried chicken breast with special spices|12','Scallop|Chicken breast in special breading, fried|12','Fajita|Vegetables, mushrooms, cheese and chicken|12','Mexican|Green pepper, chicken, corn and spices|12','Francisco|Chicken, corn, mushrooms and cheese|12','Cordon Bleu|Chicken breast, mushroom béchamel, rice|13','Supreme|Chicken stuffed with cheese and mortadella|13']],
+['Sandwiches','',['Scallop||8','Zinger||8','Mexican||8','Crispy||8','Fajita||8','Francisco||8','Supreme||8']],
+['Burgers','Served with chips and mayonnaise',['Beef burger||8.5','Mushroom burger||9','Chicken burger||7.5','Fried chicken burger|Crispy chicken, lettuce, tomato, cheese, special sauce, soft bun|8.5','Lgham burger|Juicy beef, cheese, lettuce, tomato, special sauce, oven-grilled bun|9']],
+['Chicken','Served with chips and mayonnaise',['Fried chicken|Full 22 / Half 13|Full:22,Half:13','Roasted chicken||Full:21,Half:12','Chicken wings||12']]]],
+['Arabian rice','الأرز العربي',[['Mandi and kabsa','',['Mandi whole goat||200','Mandi half goat||120','Goat mandi|Full 3 pieces, half 2 pieces|Full:11,Half:9','Chicken mandi|1 piece of chicken, rice, sauce, salads|7.5','Kabsa chicken|1 piece of chicken, rice, sauce, salads|7.5','Goat kabsa|Half 2 pieces, full 3 pieces|Half:9,Full:11','Ruz w bazella|Rice with green peas|Goat:9,Chicken:7.5','Shawarma fatteh|Crispy Arabic bread, shawarma, rice|Chicken:10,Beef:11']],
+['Biryani','Rice cooked with herbs and spices',['Mutton||9','Chicken||8.5','Vegetable||7.5','Fish biryani||11']],['Rice','',['Plain rice||5','Egg fried rice||6','Chicken egg fried rice||7']]]],
+['Indian and Pakistani','هندي وباكستاني',[['Curries','',['Haandi special|Tomato sauce with herbs and spices, rich and smooth|Mutton:9.5,Chicken:9','Butter chicken|Cream, butter, garlic, herbs and spices|9','Fish tikka masala|Boneless fish with fresh masala, yoghurt, cream, nuts|10','Achari special|Mixed pickle and spices, chef’s recipe|Mutton:9.5,Chicken:9','Karahi|Creamy chicken or mutton, yoghurt, garlic, ginger|Chicken:9,Mutton:9.5','Tikka masala|Boneless pieces in tandoori tomato masala|Mutton:9.5,Chicken:9','Ginger|Fresh tomatoes in a ginger-based sauce|Mutton:9.5,Chicken:9','Fish tikka|Marinated, charcoal-cooked, served as a sizzler|11','Chicken tikka|Marinated, charcoal-cooked, served as a sizzler|9']],
+['Pasta','',['Fettuccine chicken|Creamy alfredo sauce|9.5','Penne arrabbiata|Spicy tomato sauce|9','Mixed sauce pasta|Tomato and creamy alfredo|9','Alfredo penne|Fettuccine, chicken, alfredo|9']]]],
+['Grills','المشويات',[['Starters','Served with salads and bread',['Arabic Palace mix grill|Chicken kebab, beef kebab, shish taouk, grilled beef pieces and wings|25','Beef kebab|Three pieces of fresh meat|9.5','Chicken kebab|Three pieces of fresh chicken|8.5','Turkiye|9.5','Shish taouk|Fresh chicken breast|9','Grilled chicken||Full:20,Half:11','Grilled beef pieces||10','Grilled chicken wings||8','Grilled fish|Local fish marinated in special spices|17']],
+['Sandwiches','',['Beef kebab||7.5','Chicken kebab||7','Shish taouk||7','Turkiye||7.5','Grilled beef pieces||8']]]],
+['Bakery and pizza','المعجنات',[['Pastries','',['Muhamara||1.5','Cheese manakish||2','Meat manakish||2.5','Meat slices pie||1.5','Chicken slices pie||2','Mozzarella manakish||2','Lahm bi ajin||1.5','Zaatar manakish||1.5','Mini pizza||2']],
+['Breads','',['Arabic bread||0.5','Pakistani bread||1.5','Butter naan||1.5','Cheese naan||2.5','Garlic naan||2.5']],
+['Pizza','Big and medium',['Margarita||Big:9,Medium:7','Chicken||Big:9,Medium:7','Four season||Big:10,Medium:8','Beef||Big:9,Medium:7','Fresh cream||Big:10,Medium:8','Mushroom||Big:9,Medium:7','Shawarma||Big:10,Medium:8','Arabic Palace||Big:11,Medium:9']]]],
+['Salads and soups','السلطات والشوربة',[['Salads','',['Corn salad|Corn, lettuce, cucumber, peppers, carrots, light mayo|5.5','Tabbouleh|Parsley, tomato, bulgur, onion, olive oil, lemon|6','Fattoush|Khubz, mixed greens, vegetables|6','Chicken Caesar||7.5','Caesar salad|Lettuce, toasted bread|6','Cucumber salad||4','Tuna salad||8.5','Avocado salad|Avocado, lettuce, tomatoes, vinegar sauce|4','Mixed salad||5.5','Chef salad|Tomato, cucumber, onion, olives, feta|6','Fruit salad|Mango, apple, banana, pineapple, passion, tree tomato|7','Coleslaw||5.5','Eastern salad|Tomato, cucumber, onion, parsley, lemon|5.5']],
+['Soups','',['Chicken soup||5.5','Lentil soup||5.5','Vegetable soup||5.5','Mushroom soup||5.5','Onion soup||5.5','Meat soup|Goat meat, stock, spices|6']],
+['Appetizers and extras','',['Hummus|Chickpeas and tahini|6.5','Mtabbal|Mashed eggplant, tahini, lemon, garlic|6.5','Chips||3.5','Extra honey||1','Extra ketchup||0.8','Extra mayonnaise||1','Extra goat||4.5','Extra chicken||3.5','Tea bag||0.5']]]],
+['Coffee and tea','القهوة والشاي',[['Hot coffee','',['Espresso||2','Double espresso||3','House coffee||2.5','House coffee with milk||3','African coffee||3.5','Black coffee||3','Americano||3','Arabic coffee||3','Cappuccino||4','Café latte||4','Café mocha||5','Macchiato||3.5','Caramel macchiato||4','White chocolate mocha||3.5','Hot chocolate||4','Affogato||3.5']],
+['Iced coffee','',['Iced cappuccino||4','Iced café mocha||4','Iced caramel macchiato||4.5','Iced black coffee||3.5','Iced americano||3.5','Iced black coffee with milk||4','Iced café latte||3.5','Iced African coffee||4','Iced caramel latte||4.5']],
+['Tea','',['Very strong ginger tea||3','Masala tea with milk||3.5','Black masala tea||2.5','Hot lemon and ginger||5','Chamomile||2.5','Cinnamon||2.5','Spice tea||4.5','Green tea||2.5','Peppermint||3','African tea||3.5','Lemon tea||3','Black tea||2.5','Fresh mint tea||2.5','English tea||4','Pakistani tea||3.5','Honey tea||4','Hot milk||3']]]],
+['Juices and sweets','العصائر والحلويات',[['Fresh juice','',['Pineapple||4','Pineapple ginger||4.5','Mango||4.5','Carrot||4','Orange||5','Tropical||5','Avocado||4','Passion||4','Apple||5','Tree tomato||4','Cocktail||5','Lemonade||4.5','Detox pineapple||5','Fresh mint lemonade||5','Iced lemon ginger honey||5','Mojito||5','Mojito with fresh juice||6']],
+['Smoothies and shakes','',['Tropical smoothie|Banana, pineapple, mango|5','Mangotropicalada|Coconut and frozen yoghurt|5','Pineapple banana coconut||5','Peanut butter banana||5','Tangy orange||5','Piña colada||5','Energize|Avocado, banana, cashew nuts, milk|5','Honey smoothie|Dates, mango, strawberry, milk|5','Caribbean|Mango, strawberry|5','Avocado breeze|Banana, chia seeds, dates|5','Lemon breeze||5','Nutty shake|Pineapple, milk, dates|5','Milkshake: strawberry, vanilla, chocolate, mint, mango, coconut, cappuccino||5','Milkshake mix||6','Coffee frappe: cappuccino, caramel, white chocolate, latte, mocha||5']],
+['Ice cream and drinks','',['Ice cream scoop: vanilla, butterscotch, chocolate, nutty delight, strawberry, milk coffee, mint, mint chocolate, mango, coconut||2','Special cappuccino Reo biscuit||5','Ayran||1.5','Iced tea with fresh juice||4.5','Soda||1.5','Soda (plastic)||2','Water||1']]]]
+];
+const cart={};let cur=0,WA='250795588333',IMG={},IDX={};
+const parse=s=>{const [n,d,p]=s.split('|');const pr=(p||d).includes(':')&&p?p:p||d;return{n,d:p?d:'',p:(p||d).split(',').map(x=>x.includes(':')?x.split(':'):['',x])}};
+const tabs=$('#tabs'),mn=$('#menu');
+function mkTabs(){tabs.innerHTML='';M.forEach((c,i)=>{const b=document.createElement('button');b.textContent=c[0];b.onclick=()=>{cur=i;$('#q').value='';draw()};tabs.append(b)})}mkTabs();
+function it(s,delay){const o=parse(s),e=document.createElement('div');e.className='it';e.style.animationDelay=delay+'ms';
+e.innerHTML=`<div class="r">${IMG[o.n]?`<img class="mi" src="${IMG[o.n]}" alt="">`:''}<b>${o.n}</b>${o.p.length==1&&!o.p[0][0]?'<span class="lead"></span>':''}</div>${o.d?`<div class="d">${o.d}</div>`:''}<div class="pr"></div>`;
+const pr=e.querySelector('.pr');o.p.forEach(([l,v,x])=>{const key=o.n+(l?' ('+l+')':''),lb=(l?l+' ':'')+fmt(+v),w=document.createElement('span');w.className='pv';if(x){w.innerHTML='<small>'+lb+' · out of stock</small>';w.style.opacity='.55';pr.append(w);return}const rd=()=>{const q=cart[key]?cart[key].q:0;w.classList.toggle('has',q>0);w.innerHTML=q?`<button data-a="m" aria-label="Remove one ${key}">−</button><span class="qn">${q}</span><button data-a="p" aria-label="Add one ${key}">+</button><small>${lb}</small>`:`<button data-a="p" aria-label="Add ${key}">${lb} +</button>`};w._rd=rd;w.onclick=ev=>{const b=ev.target.closest('button');if(!b)return;const m=b.dataset.a=='m';cart[key]=cart[key]||{q:0,p:+v};cart[key].q+=m?-1:1;if(cart[key].q<1)delete cart[key];upd();const f=document.createElement('i');f.className='fl';f.textContent=m?'−1':'+1';if(m)f.style.color='#e0475f';w.append(f);setTimeout(()=>f.remove(),800)};rd();pr.append(w)});return e}
+function draw(){[...tabs.children].forEach((b,i)=>b.classList.toggle('on',i==cur&&!$('#q').value));mn.innerHTML='';const q=$('#q').value.trim().toLowerCase();let d=0;
+(q?M:[M[cur]]).forEach(c=>c[2].forEach(g=>{const its=g[2].filter(s=>!q||(s+g[0]+c[0]).toLowerCase().includes(q));if(!its.length)return;
+mn.insertAdjacentHTML('beforeend',`<div class="gt">${g[0]}${q?' <small style="opacity:.6">· '+c[0]+'</small>':''}</div>${g[1]?`<div class="gn">${g[1]}</div>`:''}`);
+const l=document.createElement('div');l.className='list';its.forEach(s=>l.append(it(s,Math.min(d++,14)*40)));mn.append(l)}));
+if(!mn.children.length){const s=dym(q);mn.innerHTML=`<p style="font-size:20px">No dishes found for “${q.replace(/[<>&]/g,'')}”.</p>`+(s?`<p style="margin-top:10px;font-size:20px">Did you mean: <button class="btn" id="dm" style="padding:4px 18px;margin-left:6px">${s}</button> ?</p>`:'<p style="margin-top:8px">Try a shorter word, like “chicken”, “mandi” or “mango”.</p>');if(s)$('#dm').onclick=()=>{$('#q').value=s;draw()}}}
+let V=[...new Set(M.flatMap(c=>[c[0],...c[2].flatMap(g=>[g[0],...g[2].map(s=>s.split('|')[0])])]).join(' ').toLowerCase().match(/[a-z]{3,}/g))];
+const ed=(a,b)=>{let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]==b[j-1]?0:1));p=c}return p[b.length]};
+function dym(q){const w=q.split(/\s+/).map(x=>{if(V.some(v=>v.includes(x)))return x;let b=null,bd=9;V.forEach(v=>{const d=ed(x,v);if(d<bd){bd=d;b=v}});return bd<=Math.max(1,Math.floor(x.length/3))?b:null});return w.every(Boolean)&&w.join(' ')!=q?w.join(' '):null}
+$('#q').oninput=draw;draw();
+function upd(){const n=Object.values(cart).reduce((a,b)=>a+b.q,0),t=Object.values(cart).reduce((a,b)=>a+b.q*b.p,0);$('#cart').classList.toggle('s',n>0);$('#cn').textContent=n+(n==1?' item · ':' items · ')+fmt(t);
+rl();
+$('#ct').textContent='Total: '+fmt(t);$('#cs').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hello Arabic Palace, I would like to order:\n'+Object.entries(cart).map(([k,v])=>v.q+' x '+k).join('\n')+'\nTotal: '+fmt(t));document.querySelectorAll('.pv').forEach(w=>w._rd&&w._rd());$('#oe').hidden=n>0;$('#ob').hidden=!n;$('#oi').textContent=n;$('#oc').textContent=n||''}
+$('#cv').onclick=()=>show('orders');
+function rl(){$('#cl').innerHTML=Object.entries(cart).map(([k,v])=>`<li><div class="nm"><b>${k}</b><small>${fmt(v.p)} each</small></div><div class="pv has"><button data-k="${k}" data-a="m" aria-label="Remove one">−</button><span class="qn">${v.q}</span><button data-k="${k}" data-a="p" aria-label="Add one">+</button></div><b class="lt">${fmt(v.q*v.p)}</b><button class="rm" data-k="${k}" data-a="x" aria-label="Delete ${k}">✕</button></li>`).join('')}
+$('#cl').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k,a=b.dataset.a;if(a=='x'||(a=='m'&&cart[k].q<2))delete cart[k];else cart[k].q+=a=='p'?1:-1;upd()};
+$('#ot').onchange=()=>{$('#oa').hidden=$('#ot').value!='Delivery'};
+$('#oclr').onclick=()=>{Object.keys(cart).forEach(k=>delete cart[k]);upd()};
+$('#cs').onclick=e=>{e.preventDefault();const n=$('#on').value.trim(),p=$('#op').value.trim(),dl=$('#ot').value=='Delivery',a=$('#oa').value.trim(),er=$('#oerr');if(!n||!p||(dl&&!a)){er.textContent=n&&p?'Please add your delivery address.':'Please add your name and phone number.';er.hidden=false;return}er.hidden=true;const t=Object.values(cart).reduce((s,v)=>s+v.q*v.p,0);open('https://wa.me/'+WA+'?text='+encodeURIComponent(`Hello Arabic Palace, I would like to order (${$('#ot').value}):\n`+Object.entries(cart).map(([k,v])=>`${v.q} x ${k} (${fmt(v.q*v.p)})`).join('\n')+`\nTotal: ${fmt(t)}\nName: ${n}\nPhone: ${p}`+(dl?`\nAddress: ${a}`:'')+($('#ono').value?`\nNotes: ${$('#ono').value}`:'')),'_blank')};
+// About
+const A=[['Offerings','All you can eat, Cocktails, Coffee, Halal food, Quick bite, Small plates'],['Dining options','Breakfast, Brunch, Lunch, Dinner, Catering, Dessert, Seating, Table service'],['Service options','Dine-in, Takeaway, Delivery, No-contact delivery, Drive-through, Outdoor seating, On-site services'],['Highlights','Great cocktails, Great coffee, Great dessert, Great tea selection'],['Popular for','Lunch, Dinner, Solo dining'],['Atmosphere','Casual, Cosy, Trendy'],['Crowd','Family friendly, Groups, Tourists, University students'],['Children','Good for kids'],
+['Accessibility','Wheelchair-accessible car park, entrance, seating and toilet'],['Amenities','Wi-Fi, Free Wi-Fi, Toilet, Gender-neutral toilets'],['Planning','Accepts reservations'],['Payments','Credit cards, Debit cards, NFC mobile payments'],['Parking','On-site parking, Free parking lot, Free street parking, Paid parking lot, Paid street parking, Paid multi-storey car park, Plenty of parking']];
+$('#ab').innerHTML=[A.slice(0,6),A.slice(6)].map(c=>'<div>'+c.map(([h,v])=>`<h3>${h}</h3><div class="chips">${v.split(', ').map(x=>`<span>${x}</span>`).join('')}</div>`).join('')+'</div>').join('');
+// Hours / open now (Kigali, UTC+2)
+let OPEN=540,CLOSE=1410,OPT='9 am',CLT='11:30 pm';
+function hours(){const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],k=new Date(Date.now()+(new Date().getTimezoneOffset()+120)*6e4),mins=k.getHours()*60+k.getMinutes(),on=mins>=OPEN&&mins<CLOSE;
+$('#hrs').innerHTML=days.map((d,i)=>`<li class="${i==k.getDay()?'t':''}"><span>${d}</span><span>${OPT} – ${CLT}</span></li>`).join('');
+$('#open').textContent=on?'Open now · closes '+CLT:'Closed now · opens '+OPT;$('#dot').classList.toggle('on',on)}hours();
+$('#mq').innerHTML=Array(2).fill('<span>مطعم القصر العربي · Shawarma · Mandi · Kabsa · Grills · Biryani · Pizza · Fresh juice · Free hot tea after your meal · </span>').join('');
+// Booking
+$('#bg').innerHTML=Array.from({length:12},(_,i)=>`<option>${i+1} ${i?'guests':'guest'}</option>`).join('')+'<option>13 or more guests</option>';$('#bd').min=new Date().toISOString().slice(0,10);
+$('#bf').onsubmit=e=>{e.preventDefault();const g=parseInt($('#bg').value)||1;open('https://wa.me/'+WA+'?text='+encodeURIComponent(`Hello Arabic Palace, I would like to book a table.\nName: ${$('#bn').value}\nPhone: ${$('#bph').value}\nDate: ${$('#bd').value}\nTime: ${$('#bt').value}\nGuests: ${g}`),'_blank')};
+// Theme + reveal + counters
+$('#tg').onclick=()=>{const r=document.documentElement,w=r.dataset.theme!='white';r.dataset.theme=w?'white':'green';const g=$('#tg');g.textContent=w?'◑':'◐';g.animate([{transform:'rotate(0)'},{transform:'rotate(360deg)'}],450)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll('[data-n]').forEach(c=>{const t=+c.dataset.n,dc=+c.dataset.d||0,s=performance.now();(function f(n){const p=Math.min((n-s)/1400,1);c.textContent=(t*(1-Math.pow(1-p,3))).toFixed(dc)+(p>=1?(c.dataset.s||''):'');if(p<1)requestAnimationFrame(f)})(s)})}),{threshold:.15});
+document.querySelectorAll('.rv').forEach((e,i)=>{e.style.transitionDelay=(i%4)*90+'ms';io.observe(e)});
+// Page router (plain #name hashes)
+const P=['favourites','menu','about','visit','book','orders'];
+function show(id){id=P.includes(id)?id:'favourites';document.querySelectorAll('.pg').forEach(p=>p.classList.remove('on'));$('#pg-'+id).classList.add('on');document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('cur',a.getAttribute('href')=='#'+id));document.documentElement.style.scrollBehavior='auto';scrollTo(0,0);document.documentElement.style.scrollBehavior='';document.body.classList.toggle('po',id=='orders');document.title=(id=='favourites'?'':id[0].toUpperCase()+id.slice(1)+' | ')+'Arabic Palace Restaurant, Kigali';try{history.replaceState(null,'','#'+id)}catch(e){}}
+const go=()=>show(location.hash.slice(1));
+addEventListener('hashchange',go);$('#lg').onclick=()=>show('favourites');document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(P.includes(id)){e.preventDefault();show(id)}});go();
+
+// ===== Shared backend (Supabase): menu, content and orders =====
+let sb=null;const CT={};
+const whenLib=(cb,t=0)=>{if(window.supabase||t>60)cb();else setTimeout(()=>whenLib(cb,t+1),100)};
+function connectSupabase(){const u=SUPABASE_URL.trim(),k=SUPABASE_ANON_KEY.trim();if(!u||!k||!window.supabase)return null;
+let role='';try{const p=k.split('.');if(p.length==3)role=JSON.parse(atob(p[1].replace(/-/g,'+').replace(/_/g,'/'))).role}catch(e){}
+if(/^sb_secret_/.test(k)||role=='service_role')return null;try{return supabase.createClient(u,k)}catch(e){return null}}
+const esc2=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tm=h=>{const [H,Mi]=String(h).split(':').map(Number);return (H%12||12)+(Mi?':'+String(Mi).padStart(2,'0'):'')+' '+(H<12?'am':'pm')};
+function applyCT(){const c=CT;if(c.tagline)$('#ct-tagline').textContent=c.tagline;
+if(c.address)$('#ct-addr').innerHTML='<b>Arabic Palace Restaurant</b><br>'+c.address.split(' / ').map(esc2).join('<br>');
+if(c.phone1||c.phone2)$('#ct-ph').innerHTML=[c.phone1,c.phone2].filter(Boolean).map(p=>`<a href="tel:+${p.replace(/\D/g,'')}">${esc2(p)}</a>`).join('<br>');
+if(c.whatsapp)WA=c.whatsapp.replace(/\D/g,'');
+if(c.open_time&&c.close_time){const [a,b]=c.open_time.split(':').map(Number),[d,e]=c.close_time.split(':').map(Number);OPEN=a*60+b;CLOSE=d*60+e;OPT=tm(c.open_time);CLT=tm(c.close_time)}
+hours();const an=$('#ann');an.hidden=!(c.announcement_on=='yes'&&c.announcement);an.textContent=c.announcement||'';
+$('#ct-foot').textContent='Arabic Palace Restaurant · '+(c.address?c.address.split(' / ').slice(1,2).join(''):'Kicukiro, Sonatubes, Kigali')+' · '+OPT+' to '+CLT}
+async function sync(){try{
+const [m,c]=await Promise.all([sb.from('od_menu').select('id,data'),sb.from('od_content').select('id,data')]);
+(c.data||[]).forEach(r=>CT[r.id]=r.data.v);applyCT();
+if(m.data&&m.data.length){const cs=new Map();IMG={};IDX={};
+m.data.map(r=>({id:r.id,...r.data})).sort((a,b)=>(a.so||0)-(b.so||0)).forEach(x=>{const c=cs.get(x.c)||{ar:x.ca||'',g:new Map()};cs.set(x.c,c);const gk=x.g||'Menu',g=c.g.get(gk)||{n:x.gn||'',i:new Map()};c.g.set(gk,g);const it=g.i.get(x.n)||{d:x.d||'',v:[]};g.i.set(x.n,it);it.v.push(x);IDX[x.n+(x.v?' ('+x.v+')':'')]=x.id;if(x.img&&!IMG[x.n])IMG[x.n]=x.img});
+M=[...cs].map(([c,o])=>[c,o.ar,[...o.g].map(([g,o2])=>[g,o2.n,[...o2.i].map(([n,o3])=>n+'|'+o3.d+'|'+o3.v.map(z=>(z.v?z.v+':':(z.out?':':''))+(z.p/1000)+(z.out?':x':'')).join(','))])]);
+V=[...new Set(M.flatMap(c=>[c[0],...c[2].flatMap(g=>[g[0],...g[2].map(s=>s.split('|')[0])])]).join(' ').toLowerCase().match(/[a-z]{3,}/g))];
+if(cur>=M.length)cur=0;mkTabs();draw()}}catch(e){void e}}
+function startBackend(){sb=connectSupabase();if(!sb)return;sync();setInterval(sync,60000);let t;['od_menu','od_content'].forEach(n=>sb.channel('cust-'+n).on('postgres_changes',{event:'*',schema:'public',table:n},()=>{clearTimeout(t);t=setTimeout(sync,400)}).subscribe())}
+whenLib(startBackend);
+$('#cs2').onclick=async()=>{const n=$('#on').value.trim(),p=$('#op').value.trim(),dl=$('#ot').value=='Delivery',a=$('#oa').value.trim(),er=$('#oerr'),b=$('#cs2');er.hidden=true;
+const fail=t=>{er.textContent=t;er.hidden=false};
+if(!n||!p||(dl&&!a))return fail(n&&p?'Please add your delivery address.':'Please add your name and phone number.');
+if(!sb){const r=localOrder(n,p,dl,a);if(!r)return fail('Online ordering is temporarily unavailable. Please call us or send your order on WhatsApp.');Object.keys(cart).forEach(k=>delete cart[k]);upd();showDone(r);return}
+const items=Object.entries(cart).map(([k,v])=>({id:IDX[k],q:v.q}));if(items.some(i=>!i.id))return fail('Some dishes could not be matched to the live menu. Please reload the page.');
+b.disabled=true;b.textContent='Sending…';
+const {data,error}=await sb.rpc('place_order',{p_name:n,p_phone:p,p_type:$('#ot').value,p_address:a,p_note:$('#ono').value.trim(),p_pay:'Pay on '+(dl?'delivery':'arrival'),p_items:items});
+b.disabled=false;b.textContent='Complete order';if(error)return fail(error.message);
+Object.keys(cart).forEach(k=>delete cart[k]);upd();
+showDone(data)};
+
+function showDone(data){$('#oe').innerHTML='<div style="font-size:60px">✅</div><h3 style="margin:10px 0">Order #'+data.no+' received</h3><p style="margin-bottom:18px">Total RF '+Math.round(data.total).toLocaleString('en')+'. We will confirm it shortly. Please keep your order number.</p><a class="btn" href="#favourites">Back home</a>'}
+// Used only when no database is set up: hands the order to the owner dashboard through the browser (same-browser demo).
+function localOrder(n,p,dl,a){try{const K='ap_orders_v1',N='ap_orderno_v1',o=JSON.parse(localStorage.getItem(K)||'{}'),no=(+localStorage.getItem(N)||1000)+1,items=Object.entries(cart).map(([k,v])=>({n:k,q:v.q,p:Math.round(v.p*1000)}));
+o['L'+no]={no,status:'new',at:Date.now(),type:$('#ot').value,name:n,phone:p,addr:a,note:$('#ono').value.trim(),items,pay:{method:'Pay on '+(dl?'delivery':'arrival'),state:'pending'},done:null,flag:null,reason:null,st:null};
+localStorage.setItem(N,no);localStorage.setItem(K,JSON.stringify(o));return{no,total:items.reduce((t,i)=>t+i.q*i.p,0)}}catch(e){return null}}
+document.querySelectorAll('input:not([aria-label]),select:not([aria-label])').forEach(e=>{if(!e.closest('label'))e.setAttribute('aria-label',e.getAttribute('placeholder')||e.name||e.id||'field')});
+</script>
+</body>
+</html>
